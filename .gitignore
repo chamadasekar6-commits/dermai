@@ -1,0 +1,33 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/app/**/__pycache__/
+backend/*.pyc
+backend/.env
+
+# Large files & wheels
+backend/*.whl
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Keep .env.example and .env.production
+!frontend/.env.production
+!backend/.env.example
+
+# SQLite local DB (jangan commit DB lokal)
+backend/dermai.db
+
+# Uploaded files (jangan commit gambar user)
+backend/uploads/predict/
+
+# Keep dataset dan model
+!backend/uploads/dataset/
+!backend/models/
+
+# OS
+.DS_Store
+Thumbs.db
